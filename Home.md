@@ -1,5 +1,3 @@
-# Roguelike Dungeons Wiki
-
 This is the wiki documentation for Roguelike Dungeons.
 
 # Settings Changes
